@@ -1,0 +1,352 @@
+{
+  "TCS": {
+    "meta": {
+      "ticker": "TCS",
+      "company_name": "Tata Consultancy Services Ltd.",
+      "exchange": "NSE",
+      "sector": "IT Services & Consulting",
+      "currency": "INR Cr",
+      "current_price": 4125.50,
+      "generated_at": "2026-12-02T10:30:00Z"
+    },
+    "verdict": {
+      "score": 81,
+      "label": "Strong Buy",
+      "summary_bullets": [
+        "Consistent net profit expansion across 4 of the last 5 quarters, backed by 24.8% operating margins.",
+        "Strong deal pipeline ($11.2B TCV) and resilient North American BFSI recovery cited in latest management commentary.",
+        "Net cash balance sheet with zero long-term debt provides high downside protection."
+      ]
+    },
+    "score_breakdown": [
+      { "factor": "Quarterly Earnings Growth", "score": 84, "weight": "35%" },
+      { "factor": "News & Filing Sentiment", "score": 78, "weight": "25%" },
+      { "factor": "Debt & Cash Flow Health", "score": 92, "weight": "25%" },
+      { "factor": "Management Guidance", "score": 70, "weight": "15%" }
+    ],
+    "quarterly_financials": [
+      { "quarter": "Q-4", "revenue": 61237, "net_profit": 11735, "operating_margin": 24.1 },
+      { "quarter": "Q-3", "revenue": 62613, "net_profit": 12040, "operating_margin": 24.5 },
+      { "quarter": "Q-2", "revenue": 64259, "net_profit": 12105, "operating_margin": 24.3 },
+      { "quarter": "Q-1", "revenue": 64988, "net_profit": 12380, "operating_margin": 24.6 },
+      { "quarter": "Latest Q", "revenue": 66420, "net_profit": 12890, "operating_margin": 24.8 }
+    ],
+    "news_sentiment": {
+      "positive_pct": 68,
+      "neutral_pct": 22,
+      "negative_pct": 10,
+      "articles": [
+        {
+          "id": "n-101",
+          "headline": "TCS expands multi-year cloud & GenAI modernization deal with European banking giant",
+          "source": "Economic Times",
+          "published_date": "2026-11-28",
+          "sentiment": "Positive",
+          "url": "#"
+        },
+        {
+          "id": "n-102",
+          "headline": "Operating margins hold firm at 24.8% despite annual wage hike cycle",
+          "source": "Mint",
+          "published_date": "2026-11-21",
+          "sentiment": "Positive",
+          "url": "#"
+        },
+        {
+          "id": "n-103",
+          "headline": "IT sector attrition stabilizes at 12.1% as fresher onboarding resumes",
+          "source": "Reuters",
+          "published_date": "2026-11-15",
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "id": "n-104",
+          "headline": "Discretionary tech spending in European retail remains cautious in Q3",
+          "source": "Bloomberg",
+          "published_date": "2026-11-09",
+          "sentiment": "Negative",
+          "url": "#"
+        }
+      ]
+    },
+    "indexed_sources": [
+      {
+        "doc_id": "doc-1",
+        "title": "TCS Q2 FY27 Consolidated Financial Results & Press Release",
+        "doc_type": "Quarterly Report",
+        "quarter": "Latest Q",
+        "published_date": "2026-10-14",
+        "url": "#"
+      },
+      {
+        "doc_id": "doc-2",
+        "title": "TCS Q1 FY27 Investor Presentation & Earnings Transcript",
+        "doc_type": "Quarterly Report",
+        "quarter": "Q-1",
+        "published_date": "2026-07-12",
+        "url": "#"
+      },
+      {
+        "doc_id": "doc-3",
+        "title": "TCS Q4 FY26 Audited Annual & Quarterly Filing",
+        "doc_type": "Quarterly Report",
+        "quarter": "Q-2",
+        "published_date": "2026-04-16",
+        "url": "#"
+      },
+      {
+        "doc_id": "doc-4",
+        "title": "TCS Q3 FY26 Financial Statement",
+        "doc_type": "Quarterly Report",
+        "quarter": "Q-3",
+        "published_date": "2026-01-11",
+        "url": "#"
+      },
+      {
+        "doc_id": "doc-5",
+        "title": "TCS Q2 FY26 Financial Statement",
+        "doc_type": "Quarterly Report",
+        "quarter": "Q-4",
+        "published_date": "2025-10-12",
+        "url": "#"
+      },
+      {
+        "doc_id": "doc-6",
+        "title": "Exchange Filing: Strategic AI Cloud Partnership Disclosure",
+        "doc_type": "Corporate Filing",
+        "quarter": "Latest Q",
+        "published_date": "2026-11-27",
+        "url": "#"
+      }
+    ]
+  },
+  "RELIANCE": {
+    "meta": {
+      "ticker": "RELIANCE",
+      "company_name": "Reliance Industries Ltd.",
+      "exchange": "NSE",
+      "sector": "Conglomerate (Energy, Retail, Telecom)",
+      "currency": "INR Cr",
+      "current_price": 3042.00,
+      "generated_at": "2026-12-02T10:30:00Z"
+    },
+    "verdict": {
+      "score": 66,
+      "label": "Hold / Watch",
+      "summary_bullets": [
+        "Jio telecom ARPU growth and Retail store expansion offset softness in Oil-to-Chemicals (O2C) refining margins.",
+        "Heavy ongoing capex in New Energy gigafactories keeps free cash flow tight in the near term.",
+        "Valuation sits near historical averages; upside catalyst depends on telecom tariff flow-through and retail demerger clarity."
+      ]
+    },
+    "score_breakdown": [
+      { "factor": "Quarterly Earnings Growth", "score": 64, "weight": "35%" },
+      { "factor": "News & Filing Sentiment", "score": 71, "weight": "25%" },
+      { "factor": "Debt & Cash Flow Health", "score": 58, "weight": "25%" },
+      { "factor": "Management Guidance", "score": 74, "weight": "15%" }
+    ],
+    "quarterly_financials": [
+      { "quarter": "Q-4", "revenue": 236533, "net_profit": 18951, "operating_margin": 16.4 },
+      { "quarter": "Q-3", "revenue": 231886, "net_profit": 17448, "operating_margin": 15.9 },
+      { "quarter": "Q-2", "revenue": 235481, "net_profit": 19323, "operating_margin": 16.7 },
+      { "quarter": "Q-1", "revenue": 240120, "net_profit": 19110, "operating_margin": 16.5 },
+      { "quarter": "Latest Q", "revenue": 244890, "net_profit": 19840, "operating_margin": 16.9 }
+    ],
+    "news_sentiment": {
+      "positive_pct": 52,
+      "neutral_pct": 33,
+      "negative_pct": 15,
+      "articles": [
+        {
+          "id": "r-201",
+          "headline": "Reliance Jio 5G subscriber base crosses 165 million with rising data consumption",
+          "source": "Business Standard",
+          "published_date": "2026-11-29",
+          "sentiment": "Positive",
+          "url": "#"
+        },
+        {
+          "id": "r-202",
+          "headline": "Jamnagar Solar & Battery Gigafactory phase-1 commissioning remains on track",
+          "source": "CNBC-TV18",
+          "published_date": "2026-11-22",
+          "sentiment": "Positive",
+          "url": "#"
+        },
+        {
+          "id": "r-203",
+          "headline": "Reliance Retail consolidates hypermarket footprint to improve store-level EBITDA",
+          "source": "Mint",
+          "published_date": "2026-11-14",
+          "sentiment": "Neutral",
+          "url": "#"
+        },
+        {
+          "id": "r-204",
+          "headline": "Global petrochemical spreads weigh on O2C segment profitability",
+          "source": "Reuters",
+          "published_date": "2026-11-05",
+          "sentiment": "Negative",
+          "url": "#"
+        }
+      ]
+    },
+    "indexed_sources": [
+      {
+        "doc_id": "r-doc-1",
+        "title": "RIL Q2 FY27 Media Release & Segment Performance",
+        "doc_type": "Quarterly Report",
+        "quarter": "Latest Q",
+        "published_date": "2026-10-18",
+        "url": "#"
+      },
+      {
+        "doc_id": "r-doc-2",
+        "title": "RIL Q1 FY27 Financial Results",
+        "doc_type": "Quarterly Report",
+        "quarter": "Q-1",
+        "published_date": "2026-07-19",
+        "url": "#"
+      },
+      {
+        "doc_id": "r-doc-3",
+        "title": "RIL Q4 FY26 Consolidated Results",
+        "doc_type": "Quarterly Report",
+        "quarter": "Q-2",
+        "published_date": "2026-04-22",
+        "url": "#"
+      },
+      {
+        "doc_id": "r-doc-4",
+        "title": "RIL Q3 FY26 Financial Statement",
+        "doc_type": "Quarterly Report",
+        "quarter": "Q-3",
+        "published_date": "2026-01-17",
+        "url": "#"
+      },
+      {
+        "doc_id": "r-doc-5",
+        "title": "RIL Q2 FY26 Financial Statement",
+        "doc_type": "Quarterly Report",
+        "quarter": "Q-4",
+        "published_date": "2025-10-15",
+        "url": "#"
+      }
+    ]
+  },
+  "INFY": {
+    "meta": {
+      "ticker": "INFY",
+      "company_name": "Infosys Limited",
+      "exchange": "NSE",
+      "sector": "IT Services & Consulting",
+      "currency": "INR Cr",
+      "current_price": 1890.25,
+      "generated_at": "2026-12-02T10:30:00Z"
+    },
+    "verdict": {
+      "score": 38,
+      "label": "Avoid / High Risk",
+      "summary_bullets": [
+        "Sequential revenue growth decelerated over the last two quarters due to project ramp-downs in telecom and manufacturing.",
+        "Operating margin compressed by 90 bps due to higher subcontractor costs and pricing pressure on renewals.",
+        "Downward revision in full-year constant currency guidance triggers near-term earnings downgrade risk."
+      ]
+    },
+    "score_breakdown": [
+      { "factor": "Quarterly Earnings Growth", "score": 34, "weight": "35%" },
+      { "factor": "News & Filing Sentiment", "score": 36, "weight": "25%" },
+      { "factor": "Debt & Cash Flow Health", "score": 68, "weight": "25%" },
+      { "factor": "Management Guidance", "score": 22, "weight": "15%" }
+    ],
+    "quarterly_financials": [
+      { "quarter": "Q-4", "revenue": 39315, "net_profit": 6368, "operating_margin": 21.2 },
+      { "quarter": "Q-3", "revenue": 40986, "net_profit": 6506, "operating_margin": 21.1 },
+      { "quarter": "Q-2", "revenue": 41764, "net_profit": 6806, "operating_margin": 21.0 },
+      { "quarter": "Q-1", "revenue": 41120, "net_profit": 6410, "operating_margin": 20.5 },
+      { "quarter": "Latest Q", "revenue": 40590, "net_profit": 6180, "operating_margin": 20.2 }
+    ],
+    "news_sentiment": {
+      "positive_pct": 21,
+      "neutral_pct": 34,
+      "negative_pct": 45,
+      "articles": [
+        {
+          "id": "i-301",
+          "headline": "Infosys trims FY revenue guidance citing slower client decision-making",
+          "source": "Economic Times",
+          "published_date": "2026-11-26",
+          "sentiment": "Negative",
+          "url": "#"
+        },
+        {
+          "id": "i-302",
+          "headline": "Brokerages cut target multiples after Q2 margin miss",
+          "source": "Moneycontrol",
+          "published_date": "2026-11-19",
+          "sentiment": "Negative",
+          "url": "#"
+        },
+        {
+          "id": "i-303",
+          "headline": "Topaz AI platform adoption grows across existing enterprise accounts",
+          "source": "Mint",
+          "published_date": "2026-11-12",
+          "sentiment": "Positive",
+          "url": "#"
+        },
+        {
+          "id": "i-304",
+          "headline": "Board maintains interim dividend payout policy despite softer topline",
+          "source": "Business Line",
+          "published_date": "2026-11-04",
+          "sentiment": "Neutral",
+          "url": "#"
+        }
+      ]
+    },
+    "indexed_sources": [
+      {
+        "doc_id": "i-doc-1",
+        "title": "Infosys Q2 FY27 IFRS Consolidated Financial Statements",
+        "doc_type": "Quarterly Report",
+        "quarter": "Latest Q",
+        "published_date": "2026-10-17",
+        "url": "#"
+      },
+      {
+        "doc_id": "i-doc-2",
+        "title": "Infosys Q1 FY27 Fact Sheet & Press Release",
+        "doc_type": "Quarterly Report",
+        "quarter": "Q-1",
+        "published_date": "2026-07-18",
+        "url": "#"
+      },
+      {
+        "doc_id": "i-doc-3",
+        "title": "Infosys Q4 FY26 Annual Financial Filing",
+        "doc_type": "Quarterly Report",
+        "quarter": "Q-2",
+        "published_date": "2026-04-19",
+        "url": "#"
+      },
+      {
+        "doc_id": "i-doc-4",
+        "title": "Infosys Q3 FY26 Financial Statement",
+        "doc_type": "Quarterly Report",
+        "quarter": "Q-3",
+        "published_date": "2026-01-16",
+        "url": "#"
+      },
+      {
+        "doc_id": "i-doc-5",
+        "title": "Infosys Q2 FY26 Financial Statement",
+        "doc_type": "Quarterly Report",
+        "quarter": "Q-4",
+        "published_date": "2025-10-14",
+        "url": "#"
+      }
+    ]
+  }
+}
